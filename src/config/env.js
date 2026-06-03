@@ -31,7 +31,7 @@ const appEnv = {
     APP_KEY: getEnv('APP_KEY'),
     APP_NAME: getEnv('APP_NAME', 'cricbuzz-live'),
     APP_LANG: getEnv('APP_LANG', 'id'),
-    APP_PORT: Number(getEnv('APP_PORT', 8000)),
+    APP_PORT: Number(getEnv('PORT', getEnv('APP_PORT', 8000))),
 
     // Config
     AXIOS_TIMEOUT: getEnv('AXIOS_TIMEOUT', '5m'),
